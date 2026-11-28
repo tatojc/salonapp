@@ -1,5 +1,7 @@
 # AppSalón · reservas y administración
 
+**Integrantes** · Jerson Cardenas, Jhoany Giraldo, Samuel Cuervo y Melquisedec Erazo
+
 Aplicación académica para reservar servicios de salón y administrar trabajadores, fotografías, precios, horarios y citas. Incluye 12 servicios con foto, cuatro profesionales iniciales, agenda compartida y acceso de administrador.
 
 Requiere **Node.js 22 o posterior**. El servidor usa módulos de Node.js y puede iniciarse sin instalar paquetes:
@@ -16,9 +18,9 @@ En Windows también puedes abrir [INICIAR_APPSALON.bat](entrega/INICIAR_APPSALON
 
 El servidor del workspace guarda los datos en `.appsalon/appsalon.json`; el lanzador de la entrega usa `entrega/Prototipo/Servidor/datos/appsalon.json`. Estas bases locales se excluyen de Git. Los precios nuevos no alteran el importe de las reservas existentes; antes de eliminar un trabajador con citas activas hay que reasignarlas o cancelarlas.
 
-La carpeta `entrega/` reúne el documento de 25 páginas, el prototipo, arquitectura, testing, anexos, manual administrativo y presentación. El [ZIP de entrega](output/Cardenas_Jerson_ProyectoFinal_UX.zip) se guarda en `output/`. Abrir [index.html](entrega/Prototipo/HTML/index.html) directamente permite demostrar las pantallas de cliente sin servidor; ese modo tiene una agenda independiente.
+La carpeta `entrega/` reúne el documento de 25 páginas, el prototipo, arquitectura, testing, anexos, manual administrativo y presentación. El [ZIP de entrega](output/AppSalon_ProyectoFinal_UX.zip) se guarda en `output/`. Abrir [index.html](entrega/Prototipo/HTML/index.html) directamente permite demostrar las pantallas de cliente sin servidor; ese modo tiene una agenda independiente.
 
-**Pendiente antes de entregar:** ejecutar las dos sesiones humanas, actualizar resultados y confirmar el nombre del estudiante. La documentación distingue pruebas técnicas, personas hipotéticas y evidencia real pendiente.
+**Pendiente antes de entregar:** ejecutar las dos sesiones humanas y actualizar los resultados. La documentación distingue pruebas técnicas, personas hipotéticas y evidencia real pendiente.
 
 Para instalar las herramientas de desarrollo y generación de documentos:
 

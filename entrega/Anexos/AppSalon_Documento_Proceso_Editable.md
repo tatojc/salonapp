@@ -1,6 +1,6 @@
 # AppSalón
 
-Jerson Cárdenas
+**Integrantes** · Jerson Cardenas, Jhoany Giraldo, Samuel Cuervo y Melquisedec Erazo
 
 Documento de proceso · 7 de noviembre de 2026
 
@@ -185,7 +185,7 @@ La jerarquía separa exploración, reserva, gestión y soporte. El catálogo per
 
 La arquitectura contempla dieciocho pantallas de cliente y nueve vistas administrativas: acceso, resumen, trabajadores, formulario de trabajador, servicios, formulario de servicio, agenda completa, detalle de cita y configuración. El diagrama de esta página resume el cliente; la segunda página del sitemap exportado muestra el panel.
 
-Nota: Archivo independiente: Arquitectura/Cardenas_Jerson_Sitemap.pdf. Incluye cliente y administración. El acceso administrativo verifica la sesión antes de mostrar o modificar datos.
+Nota: Archivo independiente: Arquitectura/AppSalon_Sitemap.pdf. Incluye cliente y administración. El acceso administrativo verifica la sesión antes de mostrar o modificar datos.
 
 ---
 
@@ -329,7 +329,7 @@ Pregunta | Respuesta actual
 
 ## Página 23: 08 / Conclusiones - Próximos pasos y mejora futura.
 
-Paso inmediato: confirmar nombre del estudiante, ejecutar las dos sesiones reales, anonimizar capturas, exportar los registros y actualizar la sección de resultados. No cambiar los campos pendientes por valores estimados. La evidencia debe permitir relacionar una observación con una tarea y una mejora.
+Paso inmediato: ejecutar las dos sesiones reales, anonimizar capturas, exportar los registros y actualizar la sección de resultados. No cambiar los campos pendientes por valores estimados. La evidencia debe permitir relacionar una observación con una tarea y una mejora.
 
 Segunda iteración: agrupar problemas por causa, medir severidad y frecuencia con su denominador, elegir hasta dos problemas críticos y ajustar el prototipo. Repetir las tareas afectadas. Comparar observaciones de forma descriptiva, sin generalizar a una población por una muestra pequeña.
 
@@ -368,8 +368,6 @@ Consulta documental realizada para esta versión: 7 de noviembre de 2026, fecha 
 Guion de cierre de sesión: agradecer la participación, confirmar qué capturas pueden conservarse, preguntar si desea retirar alguna nota y recordar que el prototipo no creó una cita real. Registrar observaciones inmediatamente para no depender de la memoria del facilitador.
 
 Registro de sesión: código, dispositivo, tarea, resultado, segundos, ayuda, facilidad, notas y capturas. La ampliación administrativa tiene un manual y pruebas técnicas propios; esas comprobaciones no sustituyen los dos participantes exigidos.
-
-Nota: Autoría por confirmar: se usa Jerson Cárdenas, inferido de la carpeta de trabajo. Revisar antes de subir el ZIP. El nombre del proyecto confirmado es AppSalón.
 
 [S1] MacKenzie, I. S. (1992). Fitts’ law as a research and design tool in human-computer interaction. Human-Computer Interaction, 7, 91-139.
 https://www.yorku.ca/mack/hci1992.html

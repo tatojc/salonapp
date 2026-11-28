@@ -5,7 +5,12 @@
   "responsivePassed": 30,
   "humanParticipants": 0,
   "humanTestingStatus": "pendiente - requisito obligatorio",
-  "studentNameStatus": "Jerson Cárdenas - inferido, por confirmar",
+  "integrantes": [
+    "Jerson Cardenas",
+    "Jhoany Giraldo",
+    "Samuel Cuervo",
+    "Melquisedec Erazo"
+  ],
   "processPages": 25,
   "adminChecks": 56,
   "persistenceChecks": 13,
@@ -16,54 +21,54 @@
       "sha256": "10f48e1d2cb0ee7aec2eb7e63d1cd394d4ffb04bde2535ceaaf55e4c1510a3a7"
     },
     {
-      "path": "Anexos/Cardenas_Jerson_Casos_de_Uso.pdf",
-      "bytes": 37878,
-      "sha256": "5806881d9d05bb0388bdc44870025caca4e8aef5aa4d97169049f090ee62b0bc"
+      "path": "Anexos/AppSalon_Casos_de_Uso.pdf",
+      "bytes": 37904,
+      "sha256": "8f177ccf6d7529e6f7bdc0237f495a27f72f9d46d5a3f9d80d191fdff22ca99e"
     },
     {
-      "path": "Anexos/Cardenas_Jerson_Documento_Proceso_Editable.md",
-      "bytes": 33684,
-      "sha256": "9e180d14625908b39080a2570b68055524f81e66304696a1304dd13d29b6a4b6"
+      "path": "Anexos/AppSalon_Documento_Proceso_Editable.md",
+      "bytes": 33543,
+      "sha256": "6958306a01216f7756c94db0a2af32a93008e64071575ac75f7f7537982dcf32"
     },
     {
-      "path": "Anexos/Cardenas_Jerson_Manual_Administracion.pdf",
-      "bytes": 878188,
-      "sha256": "8d8ca1bf7b0ad790ad3d0c6f810b0ed8f9a79ea5d55c8cccd8f5c3a28689891c"
+      "path": "Anexos/AppSalon_Manual_Administracion.pdf",
+      "bytes": 878214,
+      "sha256": "30122f57340ab9e71ba83d8160aa864d836c8e1e67fbdb031042a37ff55d6125"
     },
     {
-      "path": "Anexos/Cardenas_Jerson_Requerimientos.pdf",
-      "bytes": 45300,
-      "sha256": "b96ce4f874adddee2ec11a266eb07a3b132d0c8ad9ebcfdc2871ed5b3e72661f"
+      "path": "Anexos/AppSalon_Requerimientos.pdf",
+      "bytes": 45275,
+      "sha256": "1aa68a6708738b2690b29036cdabb39fe3151dd6664b661f236b8645e6506a9f"
     },
     {
-      "path": "Anexos/Cardenas_Jerson_User_Personas_Journeys.pdf",
-      "bytes": 38896,
-      "sha256": "c06913abd4afa173ec7cb654a544a75708a3f11d4d9cdf36f0eda80b4e67d912"
+      "path": "Anexos/AppSalon_User_Personas_Journeys.pdf",
+      "bytes": 38922,
+      "sha256": "e9f2ddc8951b5886eb2ea7236be00b904c0f68c4661a146c8b1d11e6e986a8f9"
     },
     {
-      "path": "Anexos/Cardenas_Jerson_Wireframes.pdf",
-      "bytes": 41465,
-      "sha256": "098338844e2998357b1cbc188286cb7cd46d6770db766cf007a700572ab4e913"
+      "path": "Anexos/AppSalon_Wireframes.pdf",
+      "bytes": 41491,
+      "sha256": "804df12f689b1a87d8a1bef86f3ae3eeab2e009fab1ff0ea6610f96aa0d63758"
     },
     {
-      "path": "Arquitectura/Cardenas_Jerson_Flujo_AgendarCita.pdf",
-      "bytes": 34090,
-      "sha256": "fb1547b8d6a53133e9fe863741ebbadc472b8d0b421642ad650470808920a05e"
+      "path": "Arquitectura/AppSalon_Flujo_AgendarCita.pdf",
+      "bytes": 34116,
+      "sha256": "35b4b619a8a9ee00fa6d243a1c66be2fe2b244dc9cd694f9df71b5eb55dfcebe"
     },
     {
-      "path": "Arquitectura/Cardenas_Jerson_Flujo_ReagendarCita.pdf",
-      "bytes": 34718,
-      "sha256": "c87b48f9e7898e7806d53db37beb35f27824649eca5e71822a781d745de1a35e"
+      "path": "Arquitectura/AppSalon_Flujo_ReagendarCita.pdf",
+      "bytes": 34744,
+      "sha256": "8082eba4c12e2aa27aff8c7084f90d93771244f3a37d7e752b70ad76f9d1f720"
     },
     {
-      "path": "Arquitectura/Cardenas_Jerson_Sitemap.pdf",
-      "bytes": 41487,
-      "sha256": "d553a2d6aad3ea2e8ee3bef18a9246cec7bfa166a0eaaafc015ecd1468ecd2bb"
+      "path": "Arquitectura/AppSalon_Sitemap.pdf",
+      "bytes": 41513,
+      "sha256": "2215a380f9e2b0c419de329b1a9fc01c54ac299f817b6844898a6a21c047bdbf"
     },
     {
-      "path": "Documento/Cardenas_Jerson_Documento_Proceso.pdf",
-      "bytes": 3041148,
-      "sha256": "38d23eb711a9473841f6c463f36d7b5aa76edf320aa5e0a865fa60e5c150017f"
+      "path": "Documento/AppSalon_Documento_Proceso.pdf",
+      "bytes": 3040863,
+      "sha256": "d76e6bcb5244c09abefc20ebc4f95409ef3a7092e2b28319f613336afbf0fbf1"
     },
     {
       "path": "INICIAR_APPSALON.bat",
@@ -72,18 +77,18 @@
     },
     {
       "path": "LEEME_ANTES_DE_ENTREGAR.txt",
-      "bytes": 3386,
-      "sha256": "333414c495f145b1ece2e9e753c69ae681683dd0e122f13b3eee4a0232cce5ef"
+      "bytes": 3374,
+      "sha256": "6b2dfc001db5ebaabae4c43b225ae3d8e0129aea0c2e78c62f66d334c5cffa6b"
     },
     {
-      "path": "Presentacion/Cardenas_Jerson_Guion_15_Minutos.txt",
-      "bytes": 3258,
-      "sha256": "6a6bf298c11bb153d61a935592467695603a0ca10dcf961fcc9fe4a1ae9c8df4"
+      "path": "Presentacion/AppSalon_Guion_15_Minutos.txt",
+      "bytes": 3314,
+      "sha256": "4ba044c3785f600902b4b2171b2fee6501ab4732801dfe738faa79f6814143df"
     },
     {
-      "path": "Presentacion/Cardenas_Jerson_Presentacion.pdf",
-      "bytes": 962001,
-      "sha256": "4f9d4c0d81f7ba06b9f237f565806b8bc6f1d3307d8baf7f1e43a6ff2aac38c1"
+      "path": "Presentacion/AppSalon_Presentacion.pdf",
+      "bytes": 962064,
+      "sha256": "61895612fc4102f3fdce102917b5caa262713b21cedebb23c9f6001a26b2471b"
     },
     {
       "path": "Prototipo/HTML/admin.js",
@@ -92,8 +97,8 @@
     },
     {
       "path": "Prototipo/HTML/app.js",
-      "bytes": 40252,
-      "sha256": "24c0e13c2131883c1efb5300c407168bd689a039d74e9a553b59f0042226f8a6"
+      "bytes": 40331,
+      "sha256": "696c5cde18597da20faca71fdbf2e5e3a0e016f6050ea0f1833b1db8059ae84d"
     },
     {
       "path": "Prototipo/HTML/assets/barba.jpg",
@@ -232,8 +237,8 @@
     },
     {
       "path": "Prototipo/HTML/README.txt",
-      "bytes": 3386,
-      "sha256": "333414c495f145b1ece2e9e753c69ae681683dd0e122f13b3eee4a0232cce5ef"
+      "bytes": 3374,
+      "sha256": "6b2dfc001db5ebaabae4c43b225ae3d8e0129aea0c2e78c62f66d334c5cffa6b"
     },
     {
       "path": "Prototipo/HTML/styles.css",
@@ -271,19 +276,19 @@
       "sha256": "f470a23fec1d470d331f63b9eb2c468d650f41244d847e09a0762daf25d1a08b"
     },
     {
-      "path": "Testing/Cardenas_Jerson_Plan_Testing.pdf",
-      "bytes": 39499,
-      "sha256": "21f105cf86ec491999db596fdf90dc12da7e1596303707b0a9e9da81a727f907"
+      "path": "Testing/AppSalon_Plan_Testing.pdf",
+      "bytes": 39525,
+      "sha256": "68fa522c573c2acd851beeefeca4ce114a0cb93bac8b9f96b8ab701cf7bd6e03"
     },
     {
-      "path": "Testing/Cardenas_Jerson_Resultados_Testing.pdf",
-      "bytes": 43635,
-      "sha256": "c9aaaf933d1df49173cf5bf5dd5058ab6e191d59ee599c742f5c387baebfd09b"
+      "path": "Testing/AppSalon_Resultados_Testing.pdf",
+      "bytes": 43661,
+      "sha256": "6685cecdb6f30a16ced8ded232409a33eddf977ac3a794a439bd1129ff48dcd7"
     },
     {
-      "path": "Testing/Cardenas_Jerson_Verificacion_Tecnica.pdf",
-      "bytes": 210703,
-      "sha256": "55c469a7b6bd5c7f8fcfa86fb814c361f63d549069694c5586bf8ee6e262e84d"
+      "path": "Testing/AppSalon_Verificacion_Tecnica.pdf",
+      "bytes": 210729,
+      "sha256": "1c49aa4d7710e9068258e2ac10f66df90605ea2de437b5190b221e2bdb4399ad"
     },
     {
       "path": "Testing/COMO_COMPLETAR_2_SESIONES.txt",

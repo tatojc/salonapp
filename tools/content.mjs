@@ -1,5 +1,6 @@
-export const author='Jerson Cárdenas';
-export const prefix='Cardenas_Jerson';
+export const integrantes = ['Jerson Cardenas', 'Jhoany Giraldo', 'Samuel Cuervo', 'Melquisedec Erazo'];
+export const author = integrantes.join(', ');
+export const prefix = 'AppSalon';
 export const sources=[
 ['S1','MacKenzie, I. S. (1992). Fitts’ law as a research and design tool in human-computer interaction. Human-Computer Interaction, 7, 91-139.','https://www.yorku.ca/mack/hci1992.html'],
 ['S2','Hick, W. E. (1952). On the rate of gain of information. Quarterly Journal of Experimental Psychology, 4(1), 11-26.','https://doi.org/10.1080/17470215208416600'],
@@ -109,7 +110,7 @@ export const processPages=[
 'La navegación principal tiene cuatro destinos: Inicio, Servicios, Nuestro equipo y Mis citas. El perfil tiene acceso independiente en la cabecera y la ayuda aparece en el pie. La reserva es una secuencia contextual, no un conjunto de destinos principales que compitan con el catálogo.',
 'La jerarquía separa exploración, reserva, gestión y soporte. El catálogo permite entrar directamente por una categoría, abrir detalles o seleccionar un servicio. El equipo ofrece contexto y devuelve al catálogo; no promete horarios sin conocer el servicio. Mis citas reúne acciones asociadas a una reserva específica.',
 'Esta organización responde a dos intenciones: elegir una visita nueva y ajustar una visita existente. El sitemap exportado muestra dieciocho tipos de pantalla y dos recursos auxiliares. Los identificadores de servicio, profesional y cita generan instancias; no se cuentan como pantallas adicionales para inflar el mínimo.'
-],visual:'sitemap',callout:'Archivo independiente: Arquitectura/Cardenas_Jerson_Sitemap.pdf. La guía navegable del pie permite localizar los dieciocho tipos de pantalla.'},
+],visual:'sitemap',callout:`Archivo independiente: Arquitectura/${prefix}_Sitemap.pdf. La guía navegable del pie permite localizar los dieciocho tipos de pantalla.`},
 {section:'05 / Arquitectura de información',title:'Dos flujos, con alternativas visibles.',paras:[
 'Agendar: Inicio → Servicios → Selección → Profesional → Fecha → Horario → Revisión → Confirmación → Mis citas. Si no hay servicio, no se permite continuar; si no hay horario válido, se cambia fecha o profesional; si un campo no es válido, se corrige antes de guardar. Volver conserva el borrador.',
 'Reagendar: Mis citas → Detalle → Cambiar fecha u hora → Fecha → Horario → Revisión → Confirmar cambio. La reserva anterior se conserva hasta el final y el código no cambia. Abandonar el flujo mantiene la cita original. Un horario incompatible devuelve a la selección, sin crear un duplicado.',
@@ -160,7 +161,7 @@ export const processPages=[
 'La conclusión sobre utilidad para usuarios permanece abierta. Las personas hipotéticas orientan decisiones, pero deben ajustarse cuando exista evidencia. La entrega avanza la construcción y deja explícito el requisito pendiente en lugar de declarar una evaluación que no ocurrió.'
 ],table:[['Pregunta','Respuesta actual'],['¿El flujo funciona?','Sí, en verificación técnica local documentada.'],['¿Las personas lo comprenden?','Pendiente de P01 y P02.'],['¿Está certificado como AA?','No; hay criterios implementados y revisión parcial.'],['¿Se puede operar un salón real?','Requiere backend y validación adicional.']]},
 {section:'08 / Conclusiones',title:'Próximos pasos y mejora futura.',paras:[
-'Paso inmediato: confirmar nombre del estudiante, ejecutar las dos sesiones reales, anonimizar capturas, exportar los registros y actualizar la sección de resultados. No cambiar los campos pendientes por valores estimados. La evidencia debe permitir relacionar una observación con una tarea y una mejora.',
+'Paso inmediato: ejecutar las dos sesiones reales, anonimizar capturas, exportar los registros y actualizar la sección de resultados. No cambiar los campos pendientes por valores estimados. La evidencia debe permitir relacionar una observación con una tarea y una mejora.',
 'Segunda iteración: agrupar problemas por causa, medir severidad y frecuencia con su denominador, elegir hasta dos problemas críticos y ajustar el prototipo. Repetir las tareas afectadas. Comparar observaciones de forma descriptiva, sin generalizar a una población por una muestra pequeña.',
 'Para evolucionar a producto: agenda compartida con control de concurrencia, identidad con autenticación segura, reglas comerciales verificadas, políticas de atención reales y notificaciones consentidas. El almacenamiento local no es una base de datos operativa y una reserva confirmada en este prototipo no constituye un servicio real.',
 'Para mejorar accesibilidad: validar a 320 px, con ampliación de texto, navegación por teclado en todo el flujo y lector de pantalla. Incluir personas con necesidades diversas y revisar la comprensión del resumen y de los mensajes. La conformidad debe evaluarse sobre páginas completas y procesos completos.'
@@ -174,5 +175,5 @@ export const processPages=[
 'Consulta documental realizada para esta versión: 7 de noviembre de 2026, fecha de referencia del proyecto. Las formulaciones teóricas se resumen con palabras propias; las decisiones de diseño, parámetros de cálculo y estimaciones son del proyecto.',
 'Guion de cierre de sesión: agradecer la participación, confirmar qué capturas pueden conservarse, preguntar si desea retirar alguna nota y recordar que el prototipo no creó una cita real. Registrar observaciones inmediatamente para no depender de la memoria del facilitador.',
 'Formato mínimo de observación: código de participante, dispositivo, tarea, acción observada, resultado, tiempo, ayuda, facilidad 1-7, comentario literal si existe, interpretación separada, evidencia y posible mejora. Al informar frecuencia, indicar siempre cuántas personas intentaron esa tarea.'
-],references:true,callout:'Autoría por confirmar: se usa Jerson Cárdenas, inferido de la carpeta de trabajo. Revisar antes de subir el ZIP. El nombre del proyecto confirmado es AppSalón.'}
+],references:true}
 ];

@@ -1,5 +1,11 @@
 APPSALÓN - GUION DE PRESENTACIÓN (15 minutos + 5 de preguntas)
 
+Integrantes
+Jerson Cardenas
+Jhoany Giraldo
+Samuel Cuervo
+Melquisedec Erazo
+
 0:00-2:00 CONTEXTO (diapositivas 1-2)
 Explica el problema: coordinar por separado servicio, costo y horario obliga a comparar información. Presenta el salón ficticio y el objetivo: reservar comprendiendo el compromiso. Aclara que el prototipo es local y no crea citas reales.
 
@@ -28,4 +34,4 @@ PREGUNTAS PREVISIBLES
 - ¿Dos sesiones permiten generalizar? No, son evaluación formativa exploratoria.
 - ¿La cita llega al administrador? Sí, si se usa el servidor local. Abrir index.html directamente mantiene una demostración separada sin agenda compartida.
 
-PREPARACIÓN: confirmar autoría; realizar sesiones humanas; cerrar datos personales; abrir prototipo y PDF antes de iniciar; ensayar hasta 15 minutos; llevar ZIP y copia local.
+PREPARACIÓN: realizar sesiones humanas; cerrar datos personales; abrir prototipo y PDF antes de iniciar; ensayar hasta 15 minutos; llevar ZIP y copia local.

@@ -1,8 +1,14 @@
 APPSALÓN - VERSIÓN CON ADMINISTRACIÓN
 
+Integrantes
+Jerson Cardenas
+Jhoany Giraldo
+Samuel Cuervo
+Melquisedec Erazo
+
 INICIAR EN EL WORKSPACE
 1. Si ya tenías un servidor abierto, detenlo con Ctrl+C.
-2. En C:\Users\jerson cardenas\APPSALON ejecuta: npm.cmd run preview
+2. En la carpeta del proyecto ejecuta: npm.cmd run preview
 3. Sitio: http://127.0.0.1:4173
 4. Panel: http://127.0.0.1:4173/#/admin
 
@@ -43,11 +49,10 @@ Proceso de 25 páginas, sitemap de cliente y administrador, dos flujos, personas
 Pruebas técnicas: 46/46 cliente, 56/56 panel, 13/13 persistencia y contraseña. Son verificaciones automatizadas, no participantes.
 
 PENDIENTES ANTES DE MOODLE
-- Confirmar nombre completo: Jerson Cárdenas, inferido de la carpeta.
 - Ejecutar testing con DOS PERSONAS REALES. Actualmente hay 0 documentadas.
 - Registrar P01 y P02 desde Prototipo/HTML/testing.html, exportar JSON y guardar capturas anónimas.
 - Actualizar resultados, proceso y presentación con hallazgos reales; priorizar máximo dos problemas críticos observados.
-- Comprimir de nuevo la carpeta actualizada con nombre Apellido_Nombre_ProyectoFinal_UX.zip.
+- Comprimir de nuevo la carpeta actualizada con nombre AppSalon_ProyectoFinal_UX.zip.
 
 ALCANCE
 Distribución académica para uso local. No hay despliegue público, pagos, correo ni cuentas de cliente autenticadas. El salón, personas y precios iniciales son de demostración. Usa datos ficticios al evaluar.

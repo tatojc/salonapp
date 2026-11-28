@@ -1,8 +1,11 @@
-import fs from 'node:fs/promises';import {processPages,prefix,author,sources} from './content.mjs';
+import fs from 'node:fs/promises';import {processPages,prefix,integrantes,sources} from './content.mjs';
 let r=await fs.readFile('tools/render-pdfs.mjs','utf8');r=r.replace('await pdf.destroy();','');await fs.writeFile('tools/render-pdfs.mjs',r);
 let a=await fs.readFile('entrega/Prototipo/HTML/app.js','utf8');a=a.replace('Interior de un salón con sillas y espejos, un ambiente cálido y luminoso','Profesional secando el cabello de una clienta en un salón luminoso');await fs.writeFile('entrega/Prototipo/HTML/app.js',a);
-const editable=processPages.map((p,i)=>p.type==='cover'?`# AppSalón\n\n${author}\n\nDocumento de proceso de diseño · 7 de noviembre de 2026\n\nTesting humano pendiente.`:`\n\n---\n\n## Página ${i+1}: ${p.section} - ${p.title}\n\n${(p.paras||[]).join('\n\n')}${p.table?'\n\n'+p.table.map(row=>row.join(' | ')).join('\n'):''}${p.callout?'\n\nNota: '+p.callout:''}`).join('');await fs.writeFile('entrega/Anexos/'+prefix+'_Documento_Proceso_Editable.md',editable+'\n\n'+sources.map(([id,t,u])=>`[${id}] ${t}\n${u}`).join('\n\n'));
+const editable=processPages.map((p,i)=>p.type==='cover'?`# AppSalón\n\n**Integrantes** · ${new Intl.ListFormat('es').format(integrantes)}\n\nDocumento de proceso de diseño · 7 de noviembre de 2026\n\nTesting humano pendiente.`:`\n\n---\n\n## Página ${i+1}: ${p.section} - ${p.title}\n\n${(p.paras||[]).join('\n\n')}${p.table?'\n\n'+p.table.map(row=>row.join(' | ')).join('\n'):''}${p.callout?'\n\nNota: '+p.callout:''}`).join('');await fs.writeFile('entrega/Anexos/'+prefix+'_Documento_Proceso_Editable.md',editable+'\n\n'+sources.map(([id,t,u])=>`[${id}] ${t}\n${u}`).join('\n\n'));
 await fs.writeFile('entrega/LEEME_ANTES_DE_ENTREGAR.txt',`APPSALÓN - PROYECTO FINAL UX
+
+Integrantes
+${integrantes.join('\n')}
 
 INICIO RÁPIDO
 1. Descomprime todo el ZIP.
@@ -19,11 +22,10 @@ QUÉ ESTÁ CONSTRUIDO
 - 30 comprobaciones adicionales de reflujo a 320 y 768 px.
 
 PENDIENTES OBLIGATORIOS ANTES DE MOODLE
-1. Confirmar nombre completo: se usó ${author}, inferido de la carpeta de trabajo. Tu respuesta confirmó AppSalón como proyecto, pero no el nombre personal. Si es distinto, actualizar portada, documentos y nombres de archivo.
-2. Ejecutar testing con AL MENOS DOS PERSONAS REALES. La rúbrica lo exige. Ahora hay 0 participantes documentados.
-3. Abrir Prototipo/HTML/testing.html, registrar P01 y P02, usar datos ficticios y exportar el JSON. Guardar capturas anónimas en Testing/Evidencias/Sesiones_Reales.
-4. Completar resultados cualitativos, frecuencia y severidad, priorizar máximo 2 problemas críticos reales y actualizar proceso, informe y presentación. No presentar hipótesis ni verificaciones automáticas como sesiones humanas.
-5. Comprimir la carpeta actualizada con el nombre Apellido_Nombre_ProyectoFinal_UX.zip y subir un único ZIP a Moodle. Verificar plazo en clase; la consigna no da una fecha calendario.
+1. Ejecutar testing con AL MENOS DOS PERSONAS REALES. La rúbrica lo exige. Ahora hay 0 participantes documentados.
+2. Abrir Prototipo/HTML/testing.html, registrar P01 y P02, usar datos ficticios y exportar el JSON. Guardar capturas anónimas en Testing/Evidencias/Sesiones_Reales.
+3. Completar resultados cualitativos, frecuencia y severidad, priorizar máximo 2 problemas críticos reales y actualizar proceso, informe y presentación. No presentar hipótesis ni verificaciones automáticas como sesiones humanas.
+4. Comprimir la carpeta actualizada con el nombre ${prefix}_ProyectoFinal_UX.zip y subir un único ZIP a Moodle. Verificar plazo en clase; la consigna no da una fecha calendario.
 
 LÍMITES DEL PROTOTIPO
 El salón, equipo, servicios y precios son ficticios. No hay autenticación real, correos, pagos, backend ni agenda sincronizada. Acceso y registro gestionan solo un perfil local sin contraseña. Usa información ficticia. Los controles de disponibilidad operan sobre citas de este navegador.

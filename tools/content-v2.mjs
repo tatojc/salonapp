@@ -1,7 +1,7 @@
 import * as original from './content.mjs';
-export const author=original.author,prefix=original.prefix,sources=structuredClone(original.sources),personas=structuredClone(original.personas),tasks=structuredClone(original.tasks);
+export const author=original.author,integrantes=original.integrantes,prefix=original.prefix,sources=structuredClone(original.sources),personas=structuredClone(original.personas),tasks=structuredClone(original.tasks);
 export const functional=[...structuredClone(original.functional),
-['RF13','Acceder como administrador con correo, contraseña y sesión verificada en el servidor.','Ampliación solicitada por el estudiante','Alta'],
+['RF13','Acceder como administrador con correo, contraseña y sesión verificada en el servidor.','Ampliación del proyecto','Alta'],
 ['RF14','Agregar, editar y eliminar trabajadores con fotografía, especialidades y disponibilidad.','Administración del equipo','Alta'],
 ['RF15','Agregar, editar y retirar servicios; cambiar precios, duración, foto y destacado.','Administración del catálogo','Alta'],
 ['RF16','Ver y filtrar todas las citas; reasignar, reagendar, completar, cancelar y exportar.','Administración de la agenda','Alta'],
@@ -20,7 +20,7 @@ processPages[8].paras[3]='La versión ampliada resuelve disponibilidad compartid
 processPages[10].paras[1]='La paleta se restringe a base, superficie, texto, acción y estados. El verde identifica acciones principales; terracota se reserva para advertencias y cancelación. Los doce servicios y los cuatro trabajadores iniciales tienen fotografía. Las fotos de stock son ilustrativas y pueden sustituirse desde la administración.';
 processPages[10].callout='Los retratos iniciales no identifican a trabajadores reales: acompañan perfiles ficticios. El administrador puede elegir otra foto de la galería o subir JPG, PNG o WebP de hasta 1 MB.';
 processPages[12].paras[2]='La arquitectura contempla dieciocho pantallas de cliente y nueve vistas administrativas: acceso, resumen, trabajadores, formulario de trabajador, servicios, formulario de servicio, agenda completa, detalle de cita y configuración. El diagrama de esta página resume el cliente; la segunda página del sitemap exportado muestra el panel.';
-processPages[12].callout='Archivo independiente: Arquitectura/Cardenas_Jerson_Sitemap.pdf. Incluye cliente y administración. El acceso administrativo verifica la sesión antes de mostrar o modificar datos.';
+processPages[12].callout=`Archivo independiente: Arquitectura/${prefix}_Sitemap.pdf. Incluye cliente y administración. El acceso administrativo verifica la sesión antes de mostrar o modificar datos.`;
 processPages[15].paras[2]='Los controles de cliente consultan la configuración y disponibilidad del servidor local. Las reservas se guardan con una copia de los servicios, el precio y la duración acordados. El administrador consulta la agenda completa. Las fotografías y fuentes son locales; no se solicitan imágenes a terceros al ejecutar la aplicación.';
 processPages[16].paras[2]='Se alinearon las etiquetas de fecha con el texto visible y se volvió a revisar el recorrido. En la ampliación se añadieron fotografías para todo el catálogo, retratos del equipo y panel administrativo. Las comprobaciones de administración se registran por separado de las sesiones humanas todavía pendientes.';
 processPages[19].paras[1]='Resultados técnicos: se verificó reservar, reagendar sin duplicados, cancelar y bloquear solapamientos. Se añadieron pruebas de login administrativo, gestión de trabajadores y servicios, cambio de precios, agenda completa, carga de fotos, configuración, permisos y persistencia al reiniciar.';
